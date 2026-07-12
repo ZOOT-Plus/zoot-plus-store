@@ -1,1 +1,0 @@
-{"minimum_required":"v4.0.0","stage_name":"act1break_01","actions":[{"type":"SpeedUp"},{"type":"Deploy","name":"维什戴尔","location":[7,2],"direction":"Left","costs":25},{"type":"SkillDaemon"}],"doc":{"title":"VEC-01 - 横冲直进","details":"维什戴尔刷等级"},"groups":[],"opers":[{"name":"维什戴尔","skill":3,"skill_usage":1}]}

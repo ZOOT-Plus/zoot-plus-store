@@ -1,1 +1,0 @@
-{"minimum_required":"v4.0.0","stage_name":"act42side_07","actions":[{"type":"SpeedUp"},{"type":"Deploy","name":"逻各斯","location":[9,1],"direction":"Left"},{"type":"Deploy","name":"棘刺","location":[1,6],"direction":"Right"}],"doc":{"title":"MT-7 - 丧礼 自用","details":"MT-7 - 丧礼 自用"},"groups":[],"opers":[{"name":"逻各斯","skill":1,"skill_usage":0},{"name":"棘刺","skill":1,"skill_usage":0}]}
