@@ -1,0 +1,1 @@
+{"version":3,"stage_name":"act49side_02","minimum_required":"v6.0.0","doc":{"title":"TA-2 - 大头鬼","details":"作者：Aix_青冬"},"opers":[{"name":"斩业星熊","skill":1,"requirements":{"skill_level":7}}],"groups":[],"actions":[{"type":"SpeedUp"},{"name":"斩业星熊","location":[2,3],"direction":"Right","type":"Deploy"},{"type":"SkillDaemon"}]}
