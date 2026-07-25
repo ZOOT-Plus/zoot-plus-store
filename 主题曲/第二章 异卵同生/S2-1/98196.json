@@ -1,0 +1,1 @@
+{"version":3,"stage_name":"sub_02-01","minimum_required":"v6.0.0","doc":{"title":"第二章 异卵同生 - S2-1 - 迟缓-1","details":"作者：Aix_青冬"},"opers":[{"name":"丰川祥子","skill":2,"requirements":{"skill_level":10,"module":2}}],"groups":[],"actions":[{"type":"SpeedUp"},{"name":"丰川祥子","location":[8,3],"direction":"Left","type":"Deploy"},{"type":"SkillDaemon"}]}
