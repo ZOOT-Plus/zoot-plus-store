@@ -1,0 +1,1 @@
+{"minimum_required":"v6.0.0","stage_name":"act53side_05","actions":[{"type":"Deploy","name":"丰川祥子","location":[1,1],"direction":"Right"},{"type":"SpeedUp"},{"type":"SkillDaemon","doc_color":"Gray","doc":"有微小概率翻车,带个高台往右放即可\n(比如时隙就不错)"}],"doc":{"title":"to-5 一人一步 刷信赖/刷玉","details":"精二60,2技能专三"},"groups":[],"opers":[{"name":"丰川祥子","skill":2,"skill_usage":0}],"difficulty":1}
