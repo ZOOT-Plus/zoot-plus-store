@@ -1,0 +1,1 @@
+{"minimum_required":"v6.0.0","stage_name":"act53side_01","actions":[{"type":"Deploy","name":"圣聆初雪","location":[2,4],"direction":"Left"},{"type":"SpeedUp"},{"type":"SkillDaemon"}],"doc":{"title":"TO-1 收件信：终点 圣聆初雪单人","details":"TO-1 收件信：终点 圣聆初雪单人"},"groups":[],"opers":[{"name":"圣聆初雪","skill":2,"skill_usage":0}]}
