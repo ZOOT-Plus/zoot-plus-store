@@ -1,0 +1,1 @@
+{"version":3,"stage_name":"sub_02-06","minimum_required":"v6.0.0","doc":{"title":"第二章 异卵同生 - S2-6 - 术师-2","details":"作者：Aix_青冬（b站同名）"},"opers":[{"name":"维什戴尔","skill":1,"requirements":{"level":90,"skill_level":7,"module":1}}],"groups":[],"actions":[{"type":"SpeedUp"},{"name":"维什戴尔","location":[8,3],"direction":"Left","type":"Deploy"},{"type":"SkillDaemon"}]}
