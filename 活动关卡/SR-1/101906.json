@@ -1,0 +1,1 @@
+{"version":3,"stage_name":"act54side_01","minimum_required":"v6.0.0","doc":{"title":"SR-1 - 月出","details":"SR-1 - 月出"},"opers":[{"name":"圣聆初雪","skill":2,"requirements":{"elite":2,"level":60,"skill_level":10,"module":2,"potentiality":1}}],"groups":[],"actions":[{"type":"SpeedUp"},{"name":"圣聆初雪","location":[4,4],"direction":"Right","type":"Deploy"},{"type":"SkillDaemon"}]}
