@@ -1,0 +1,1 @@
+{"minimum_required":"v6.0.0","stage_name":"act1dp_01","formation":true,"support_unit_usage":2,"support_unit_name":"圣聆初雪","actions":[{"type":"Deploy","name":"圣聆初雪","location":[3,3],"direction":"Right"}],"doc":{"title":"小羊活动","details":"小羊活动"},"groups":[],"opers":[{"name":"圣聆初雪","skill":3,"skill_usage":1},{"name":"夜刀","skill":1,"skill_usage":0}]}
