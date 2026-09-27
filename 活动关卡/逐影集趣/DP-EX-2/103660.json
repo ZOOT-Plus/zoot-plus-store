@@ -1,0 +1,1 @@
+{"minimum_required":"v6.0.0","stage_name":"act1dp_ex02","actions":[{"type":"Deploy","name":"维什戴尔","location":[5,0],"direction":"Up"},{"type":"Skill","name":"维什戴尔"}],"doc":{"title":"DP-EX-2","details":"自用"},"groups":[],"opers":[{"name":"维什戴尔","skill":3,"skill_usage":1}],"difficulty":1}
