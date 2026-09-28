@@ -1,0 +1,1 @@
+{"minimum_required":"v6.0.0","stage_name":"camp_r_33","actions":[{"type":"Deploy","name":"圣聆初雪","location":[7,5],"direction":"Down"},{"type":"Deploy","name":"结城理","location":[4,4],"direction":"Down"}],"doc":{"title":"卫戍协议:盟约","details":"卫戍协议:盟约"},"groups":[],"opers":[{"name":"圣聆初雪","skill":2,"skill_usage":0},{"name":"结城理","skill":3,"skill_usage":0}]}
