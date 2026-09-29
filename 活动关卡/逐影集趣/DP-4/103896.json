@@ -1,0 +1,1 @@
+{"minimum_required":"v6.0.0","stage_name":"act1dp_04","actions":[{"type":"Deploy","name":"圣聆初雪","location":[8,2],"direction":"Down"}],"doc":{"title":"DP-4","details":"需要选一下角色"},"groups":[],"opers":[{"name":"圣聆初雪"}]}

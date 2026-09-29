@@ -1,0 +1,1 @@
+{"version":3,"stage_name":"act3break_sp02","minimum_required":"v6.0.0","doc":{"title":" VEC-SP02 梅单人","details":" VEC-SP02 梅单人"},"opers":[{"name":"梅","skill":2,"skill_usage":1,"requirements":{"elite":1,"level":60,"skill_level":7,"module":-1,"potentiality":1}}],"groups":[],"actions":[{"type":"Deploy","name":"梅","location":[3,2],"direction":"Right"},{"type":"SkillDaemon"}]}

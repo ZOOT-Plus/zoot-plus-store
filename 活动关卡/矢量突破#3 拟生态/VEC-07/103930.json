@@ -1,0 +1,1 @@
+{"minimum_required":"v6.0.0","stage_name":"act3break_07","actions":[{"type":"Deploy","name":"予愿安洁莉娜","location":[9,3],"direction":"Left","costs":0},{"type":"Deploy","name":"结城理","location":[4,5],"direction":"Left"}],"doc":{"title":"矢量突破-VEC-07","details":"矢量突破-VEC-07"},"groups":[],"opers":[{"name":"结城理","skill":3,"skill_usage":0},{"name":"予愿安洁莉娜","skill":3,"skill_usage":1}]}
