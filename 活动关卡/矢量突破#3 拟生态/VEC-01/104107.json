@@ -1,0 +1,1 @@
+{"minimum_required":"v6.0.0","stage_name":"act3break_01","actions":[{"type":"SpeedUp","kills":0},{"type":"Deploy","name":"结城理","location":[7,3],"direction":"Down"},{"type":"SkillDaemon"}],"doc":{"title":"矢量突破VEC-01","details":"编队就放牢理一个人，人带多了会增加作业时间"},"groups":[],"opers":[{"name":"结城理","skill":3,"skill_usage":0}]}

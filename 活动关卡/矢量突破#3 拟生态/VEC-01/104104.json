@@ -1,0 +1,1 @@
+{"stage_name":"act3break_01","minimum_required":"v6.0.0","doc":{"title":"核心突破","details":"核心突破"},"opers":[{"name":"结城理","skill":3,"skill_usage":0}],"groups":[],"actions":[{"type":"SpeedUp"},{"costs":16,"type":"Deploy","name":"结城理","location":[7,3],"direction":"Down"}]}
