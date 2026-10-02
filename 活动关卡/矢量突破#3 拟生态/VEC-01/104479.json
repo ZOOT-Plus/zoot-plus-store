@@ -1,0 +1,1 @@
+{"minimum_required":"v6.0.0","stage_name":"act3break_01","actions":[{"type":"Deploy","name":"结城理","location":[7,3],"direction":"Down"},{"type":"Deploy","name":"安洁莉娜","location":[6,4],"direction":"Left","costs":0}],"doc":{"title":"1","details":"1"},"groups":[],"opers":[{"name":"安洁莉娜","skill":3,"skill_usage":1},{"name":"结城理","skill":3,"skill_usage":0}]}
