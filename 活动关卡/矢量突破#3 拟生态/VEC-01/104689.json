@@ -1,0 +1,1 @@
+{"minimum_required":"v6.0.0","stage_name":"act3break_01","actions":[{"type":"Deploy","name":"结城理","location":[7,3],"direction":"Down","costs":17}],"doc":{"title":"自用矢量脚本","details":"参考https://www.bilibili.com/video/BV1cWaJ63E3k?t=19.4"},"groups":[],"opers":[{"name":"结城理","skill":3,"skill_usage":0}]}
