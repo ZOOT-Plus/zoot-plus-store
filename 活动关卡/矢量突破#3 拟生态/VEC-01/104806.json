@@ -1,0 +1,1 @@
+{"minimum_required":"v6.0.0","stage_name":"act3break_01","actions":[{"type":"Deploy","name":"结城理","location":[7,3],"direction":"Down"},{"type":"SpeedUp"},{"type":"SkillDaemon"}],"doc":{"title":"矢量突破VEC01","details":"参考prts://104107，作者：达克威尔\n结城理助战版本"},"groups":[],"opers":[{"name":"结城理","skill":3,"skill_usage":0},{"name":"阿米娅","skill":1,"skill_usage":0}]}
