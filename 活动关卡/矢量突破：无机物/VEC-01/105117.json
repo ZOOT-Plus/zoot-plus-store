@@ -1,0 +1,1 @@
+{"minimum_required":"v6.0.0","stage_name":"act1break_01","actions":[{"type":"Deploy","name":"斩业星熊","location":[4,1],"direction":"Right","costs":18}],"doc":{"title":"VEC-01 星熊挂机","details":"VEC-01 星熊挂机"},"groups":[],"opers":[{"name":"斩业星熊","skill":2,"skill_usage":0}]}

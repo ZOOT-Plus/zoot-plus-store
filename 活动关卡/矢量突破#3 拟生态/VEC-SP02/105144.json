@@ -1,0 +1,1 @@
+{"minimum_required":"v6.0.0","stage_name":"act3break_sp02","actions":[{"type":"Deploy","name":"空构","location":[5,2],"direction":"Right"}],"doc":{"title":"卫戍协议:盟约","details":"卫戍协议:盟约"},"groups":[],"opers":[{"name":"空构","skill":1,"skill_usage":0}]}
