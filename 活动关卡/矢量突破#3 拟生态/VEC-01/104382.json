@@ -1,1 +1,1 @@
-{"minimum_required":"v6.0.0","stage_name":"act3break_01","actions":[{"type":"Deploy","name":"结城理","location":[7,3],"direction":"Down"}],"doc":{"title":"结城理刷一级","details":"结城理刷一级"},"groups":[],"opers":[]}
+{"minimum_required":"v6.0.0","stage_name":"act3break_01","actions":[{"type":"SpeedUp"},{"type":"Deploy","name":"结城理","location":[7,3],"direction":"Down"}],"doc":{"title":"结城理刷一级","details":"结城理刷一级"},"groups":[],"opers":[]}
