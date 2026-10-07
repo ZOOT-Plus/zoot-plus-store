@@ -1,0 +1,1 @@
+{"minimum_required":"v6.18.0-beta.3","stage_name":"act3break_01","actions":[{"type":"SpeedUp"},{"type":"Deploy","name":"维什戴尔","location":[2,2],"direction":"Right","costs":25},{"type":"SkillDaemon"},{"type":"Click","location":[7,5]}],"doc":{"title":"VEC-01ew自用","details":"需精二6033"},"groups":[],"opers":[{"name":"维什戴尔","skill":3,"skill_usage":1}]}

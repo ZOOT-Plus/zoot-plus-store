@@ -1,0 +1,1 @@
+{"minimum_required":"v6.0.0","stage_name":"act3break_sp13","actions":[{"type":"Deploy","name":"荒芜拉普兰德","location":[7,5],"direction":"Up","costs":20},{"type":"SkillUsage","name":"荒芜拉普兰德","skill_usage":2,"skill_times":1},{"type":"SpeedUp"}],"doc":{"title":"乙醇暴动一人两步","details":"乙醇暴动一人两步"},"groups":[],"opers":[{"name":"荒芜拉普兰德","skill":1,"skill_usage":0}]}
