@@ -1,0 +1,1 @@
+{"minimum_required":"v6.0.0","stage_name":"act52side_04","actions":[{"type":"SpeedUp"},{"type":"Deploy","name":"予愿安洁莉娜","location":[5,5],"direction":"Up"},{"type":"SkillDaemon"}],"doc":{"title":"YW-4 走上街道","details":"YW-4 走上街道"},"groups":[],"opers":[{"name":"予愿安洁莉娜","skill":3,"skill_usage":1}]}

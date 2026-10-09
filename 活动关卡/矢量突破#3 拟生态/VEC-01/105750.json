@@ -1,0 +1,1 @@
+{"minimum_required":"v6.0.0","stage_name":"act3break_01","actions":[{"type":"Deploy","name":"予愿安洁莉娜","location":[3,1],"direction":"Down"},{"type":"Skill","name":"予愿安洁莉娜"},{"type":"SpeedUp"}],"doc":{"title":"懒人刷分，天上洁单核","details":"后面关打不过，但是想要材料，只有这样喽"},"groups":[],"opers":[{"name":"予愿安洁莉娜","skill":3,"skill_usage":1}]}

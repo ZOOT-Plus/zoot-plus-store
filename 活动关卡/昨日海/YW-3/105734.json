@@ -1,0 +1,1 @@
+{"version":3,"stage_name":"act52side_03","minimum_required":"v6.0.0","doc":{"title":"YW-3 - 破手铐 - 52单核","details":"YW-3 - 破手铐"},"opers":[{"name":"乌尔比安","skill":2,"requirements":{"elite":2,"level":60,"skill_level":10,"module":1,"potentiality":1}}],"groups":[],"actions":[{"name":"乌尔比安","type":"Deploy","location":[8,3],"direction":"Up"},{"type":"SpeedUp"},{"type":"SkillDaemon"}]}
