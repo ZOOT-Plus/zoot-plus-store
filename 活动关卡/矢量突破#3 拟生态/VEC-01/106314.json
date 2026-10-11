@@ -1,0 +1,1 @@
+{"minimum_required":"v6.0.0","stage_name":"act3break_01","actions":[{"type":"Deploy","name":"斩业星熊","location":[3,1],"direction":"Right","costs":20},{"type":"Deploy","name":"黍","location":[2,1],"direction":"Right","costs":18}],"doc":{"title":"矢量突破挂机刷等级","details":"矢量突破挂机刷等级"},"groups":[],"opers":[{"name":"斩业星熊","skill":2,"skill_usage":0},{"name":"黍","skill":1,"skill_usage":0}]}
