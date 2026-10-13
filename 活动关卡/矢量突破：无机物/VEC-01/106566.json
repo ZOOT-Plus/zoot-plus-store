@@ -1,0 +1,1 @@
+{"minimum_required":"v6.0.0","stage_name":"act1break_01","actions":[{"type":"Deploy","name":"芬","location":[4,1],"direction":"Right"},{"type":"Deploy","name":"圣聆初雪","location":[6,2],"direction":"Right","costs":0}],"doc":{"title":"111","details":"111"},"groups":[],"opers":[{"name":"芬","skill":1,"skill_usage":0},{"name":"圣聆初雪","skill":2,"skill_usage":0}]}
