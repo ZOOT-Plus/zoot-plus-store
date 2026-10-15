@@ -1,0 +1,1 @@
+{"minimum_required":"v6.0.0","stage_name":"act3break_01","actions":[{"type":"SkillDaemon"},{"type":"Deploy","name":"结城理","location":[3,1],"direction":"Right"}],"doc":{"title":"卫戍协议:盟约","details":"精二专三结城理单刷一层"},"groups":[],"opers":[{"name":"结城理","skill":3,"skill_usage":1}]}
