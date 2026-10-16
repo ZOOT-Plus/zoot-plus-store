@@ -1,0 +1,1 @@
+{"stage_name":"act18d3_tr01","minimum_required":"v6.0.0","doc":{"title":"覆潮之下·复刻 - SV-TR-1 - 疼痛增幅","details":"覆潮之下·复刻 - SV-TR-1 - 疼痛增幅"},"opers":[{"name":"玫兰莎"},{"name":"卡缇"}],"groups":[],"actions":[{"name":"卡缇","type":"Deploy","location":[1,2],"direction":"Right"},{"name":"玫兰莎","type":"Deploy","location":[2,3],"direction":"Up"}]}
