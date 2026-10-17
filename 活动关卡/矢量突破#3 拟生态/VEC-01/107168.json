@@ -1,0 +1,1 @@
+{"stage_name":"act3break_01","minimum_required":"v6.0.0","doc":{"title":"速刷矢量突破","details":"速刷矢量突破"},"opers":[{"name":"予愿安洁莉娜","skill":3,"skill_usage":0,"skill_times":1}],"groups":[],"actions":[{"type":"SpeedUp"},{"name":"予愿安洁莉娜","type":"Deploy","location":[2,1],"direction":"Right","post_delay":6000},{"name":"予愿安洁莉娜","type":"Skill"},{"type":"SkillDaemon"}]}
