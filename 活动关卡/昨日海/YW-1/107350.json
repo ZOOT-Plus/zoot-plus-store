@@ -1,0 +1,1 @@
+{"minimum_required":"v6.0.0","stage_name":"act52side_01","actions":[{"type":"Deploy","name":"炎熔","location":[4,2],"direction":"None","costs":22},{"type":"SpeedUp","pre_delay":1000}],"doc":{"title":"昨日海1","details":"昨日海1"},"groups":[],"opers":[{"name":"炎熔","skill":1,"skill_usage":0},{"name":"玫兰莎","skill":1,"skill_usage":0},{"name":"梓兰","skill":1,"skill_usage":0}]}
