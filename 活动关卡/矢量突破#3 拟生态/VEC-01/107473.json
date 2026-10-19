@@ -1,0 +1,1 @@
+{"version":3,"minimum_required":"v6.0.0","doc":{"title":"矢量突破 - VEC-01 - 拳拳生风","details":"矢量突破 - VEC-01 - 拳拳生风"},"stage_name":"act3break_01","opers":[{"name":"怒潮凛冬","requirements":{"elite":2,"level":60,"skill_level":10,"potentiality":1,"module":-1},"skill":2}],"groups":[],"actions":[{"type":"Deploy","name":"怒潮凛冬","location":[7,3],"direction":"Down"}]}
