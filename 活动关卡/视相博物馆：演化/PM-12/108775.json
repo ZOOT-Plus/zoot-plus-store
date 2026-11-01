@@ -1,0 +1,1 @@
+{"minimum_required":"v6.0.0","stage_name":"act1museum_m4_03","actions":[{"type":"Deploy","name":"阿斯卡纶","location":[7,4],"direction":"Down"},{"type":"Deploy","name":"圣聆初雪","location":[4,3],"direction":"None"}],"doc":{"title":"卫戍协议:盟约","details":"卫戍协议:盟约"},"groups":[],"opers":[{"name":"圣聆初雪","skill":1,"skill_usage":0},{"name":"阿斯卡纶","skill":1,"skill_usage":0}]}

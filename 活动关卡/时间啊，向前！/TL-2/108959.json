@@ -1,0 +1,1 @@
+{"version":3,"stage_name":"act55side_02","minimum_required":"v6.0.0","doc":{"title":"时间啊，向前！ - TL-2 - 孑遗的道路 塔露拉单人","details":"塔露拉单人摆完挂机，测试练度精二60"},"opers":[{"name":"塔露拉","skill":2,"requirements":{"elite":2,"level":60,"skill_level":7}}],"groups":[],"actions":[{"name":"塔露拉","type":"Deploy","location":[7,5],"direction":"Left"},{"type":"SpeedUp"},{"type":"SkillDaemon"}]}

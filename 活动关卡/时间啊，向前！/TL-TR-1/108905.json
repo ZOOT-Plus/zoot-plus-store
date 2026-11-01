@@ -1,0 +1,1 @@
+{"version":3,"stage_name":"act55side_tr01","minimum_required":"v6.0.0","doc":{"title":"时间啊，向前！ - TL-TR-1 - 战争的艺术","details":"时间啊，向前！ - TL-TR-1 - 战争的艺术"},"opers":[],"groups":[],"actions":[{"name":"自爆榴弹","type":"Deploy","location":[2,2]},{"name":"苦艾","type":"Deploy","location":[1,4],"direction":"Right"},{"type":"SpeedUp"}]}
