@@ -1,0 +1,1 @@
+{"stage_name":"main_16-08","opers":[],"actions":[{"type":"SpeedUp"},{"type":"SkillDaemon"}],"minimum_required":"v4.0.0","doc":{"title":"16-9 固定剧情","details":"进入战斗后可加速，推进战中对话并等待演出结束。"}}
