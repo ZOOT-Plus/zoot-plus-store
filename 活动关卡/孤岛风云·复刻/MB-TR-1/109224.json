@@ -1,1 +1,0 @@
-{"stage_name":"act15d0_tr01","opers":[{"name":"禁锢装置"}],"actions":[{"type":"SpeedUp"},{"type":"SetUnitLocation","name":"禁锢装置","location":[5,3]},{"type":"Skill","name":"禁锢装置","location":[5,3]},{"type":"SkillDaemon"}],"minimum_required":"v4.0.0","doc":{"title":"MB-TR-1 镣铐与舞蹈","details":"固定阵容。禁锢装置技能就绪时使用一次。装置说明参考 PRTS https://prts.wiki/w/MB-TR-1"}}
