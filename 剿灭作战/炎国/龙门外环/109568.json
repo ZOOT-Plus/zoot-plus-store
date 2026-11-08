@@ -1,0 +1,1 @@
+{"minimum_required":"v6.0.0","stage_name":"camp_02","actions":[{"type":"Deploy","name":"圣聆初雪","location":[9,3],"direction":"Left"},{"type":"Deploy","name":"安赛尔","location":[10,3],"direction":"Down"},{"type":"SpeedUp"},{"type":"SkillDaemon"}],"doc":{"title":"龙门挂机剿灭","details":"萌新自用"},"groups":[],"opers":[{"name":"圣聆初雪"},{"name":"安赛尔"}]}
