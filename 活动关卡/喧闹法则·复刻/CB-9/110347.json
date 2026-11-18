@@ -1,0 +1,1 @@
+{"version":3,"minimum_required":"v6.0.0","doc":{"title":" CB-9 - 初雪单核","details":" CB-9 - 初雪单核"},"stage_name":"act5d0_09","opers":[{"name":"圣聆初雪","requirements":{"elite":2,"level":90,"skill_level":10,"potentiality":1,"module":2},"skill":2,"skill_usage":0}],"groups":[],"actions":[{"type":"SpeedUp"},{"type":"Deploy","location":[4,2],"direction":"Right","name":"圣聆初雪"}]}
