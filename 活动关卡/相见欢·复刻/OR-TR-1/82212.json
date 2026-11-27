@@ -1,0 +1,1 @@
+{"stage_name":"act40side_tr01","minimum_required":"v4.0.0","doc":{"title":"OR-TR-1 - 翡翠墨玉","details":"全自动"},"opers":[],"groups":[],"actions":[{"type":"SpeedUp","post_delay":1},{"type":"SpeedUp"},{"kills":18,"name":"“监工专员”","type":"Skill","location":[1,1]}]}
