@@ -1,0 +1,1 @@
+{"version":3,"stage_name":"act56side_tr01","minimum_required":"v6.0.0","doc":{"title":"星星不愿入睡 - DS-TR-1 - 幻想集","details":"教程关"},"opers":[],"groups":[],"actions":[{"type":"SpeedUp"},{"name":"杜宾","type":"Deploy","location":[5,4],"direction":"Up"},{"name":"爱丽丝","type":"Deploy","location":[6,4],"direction":"Up"},{"type":"SkillDaemon"}]}
