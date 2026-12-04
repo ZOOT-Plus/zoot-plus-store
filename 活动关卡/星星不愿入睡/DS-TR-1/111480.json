@@ -1,0 +1,1 @@
+{"version":3,"minimum_required":"v6.0.0","doc":{"title":"星星不愿入睡 - DS-TR-1 - 幻想集","details":"星星不愿入睡 - DS-TR-1 - 幻想集"},"stage_name":"act56side_tr01","opers":[],"groups":[],"actions":[{"type":"Deploy","name":"杜宾","location":[5,5],"direction":"Up"},{"type":"Deploy","name":"爱丽丝","location":[6,4],"direction":"Left"}]}
