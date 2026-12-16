@@ -1,0 +1,1 @@
+{"minimum_required":"v6.0.0","stage_name":"act47side_03","actions":[{"type":"Deploy","name":"莫菲丝","location":[3,4],"direction":"Up"}],"doc":{"title":"ur-3莫菲丝单核","details":"ur-3莫菲丝单核"},"groups":[],"opers":[{"name":"莫菲丝","skill":3,"skill_usage":1}]}
